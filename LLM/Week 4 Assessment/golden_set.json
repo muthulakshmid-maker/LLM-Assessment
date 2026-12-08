@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "ticket": "I was charged twice for my monthly subscription.",
+    "category": "Billing",
+    "priority": "High"
+  },
+  {
+    "id": 2,
+    "ticket": "I forgot my password and cannot log in.",
+    "category": "Account Access",
+    "priority": "Medium"
+  },
+  {
+    "id": 3,
+    "ticket": "The application crashes whenever I open it.",
+    "category": "Technical Support",
+    "priority": "High"
+  },
+  {
+    "id": 4,
+    "ticket": "Where is my package? It has not arrived.",
+    "category": "Shipping",
+    "priority": "Medium"
+  },
+  {
+    "id": 5,
+    "ticket": "I want to cancel my subscription and get a refund.",
+    "category": "Cancellation/Refund",
+    "priority": "Medium"
+  },
+  {
+    "id": 6,
+    "ticket": "My invoice shows an incorrect amount.",
+    "category": "Billing",
+    "priority": "Medium"
+  },
+  {
+    "id": 7,
+    "ticket": "My account is locked after several login attempts.",
+    "category": "Account Access",
+    "priority": "High"
+  },
+  {
+    "id": 8,
+    "ticket": "The website displays an error when I click Submit.",
+    "category": "Technical Support",
+    "priority": "High"
+  },
+  {
+    "id": 9,
+    "ticket": "The tracking information has not updated for three days.",
+    "category": "Shipping",
+    "priority": "Low"
+  },
+  {
+    "id": 10,
+    "ticket": "Please cancel my order before it ships.",
+    "category": "Cancellation/Refund",
+    "priority": "Medium"
+  },
+  {
+    "id": 11,
+    "ticket": "I need a copy of my payment receipt.",
+    "category": "Billing",
+    "priority": "Low"
+  },
+  {
+    "id": 12,
+    "ticket": "I cannot access my account because the verification code never arrives.",
+    "category": "Account Access",
+    "priority": "High"
+  },
+  {
+    "id": 13,
+    "ticket": "The app is running very slowly on my phone.",
+    "category": "Technical Support",
+    "priority": "Medium"
+  },
+  {
+    "id": 14,
+    "ticket": "My package was delivered to the wrong address.",
+    "category": "Shipping",
+    "priority": "High"
+  },
+  {
+    "id": 15,
+    "ticket": "I would like to request a refund for a product I returned.",
+    "category": "Cancellation/Refund",
+    "priority": "Medium"
+  }
+]
